@@ -23,7 +23,7 @@ Find the member organization for any country on [GS1's list of member organizati
 
 | GS1 organization | How products reach GS1 from GS1 Assistant |
 |---|---|
-| GS1 Germany, Netherlands, Sweden, Brazil | Auto Sync, after you connect your GS1 account |
+| GS1 Germany, Netherlands, Sweden, Brazil | Auto Sync, after you connect your GS1 account, on plans that include it |
 | GS1 UK, US, Canada, France, Norway, Romania | An import file you upload to your GS1 portal |
 | Any other organization | You add products in your GS1 portal yourself |
 

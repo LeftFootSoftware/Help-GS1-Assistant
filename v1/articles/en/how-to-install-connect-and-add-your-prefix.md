@@ -5,7 +5,7 @@ Set up GS1 Assistant in three short tasks: scan your store, add your GS1 company
 ### Before you start
 
 - **A GS1 company prefix.** GS1 Assistant assigns GTINs from a prefix you already own. Not sure you have one? See [Before You Install: Do You Have a GS1 Company Prefix?](https://gs1assistant.crisp.help/en/article/before-you-install-do-you-have-a-gs1-company-prefix-1rhru8v/)
-- **A plan that fits your prefix.** Essential supports prefixes up to 100 GTINs, Growth up to 1,000, and Automation any size.
+- **A plan that fits your prefix.** Plans differ in the prefix size they support. The plan page in the app and the App Store listing show the sizes.
 - **GS1 Assistant installed** from the Shopify App Store. Open it from **Apps** > **GS1 Assistant** in your Shopify admin.
 
 The Dashboard's **Setup guide** lists the same tasks and ticks each one off as you finish it.
@@ -62,7 +62,7 @@ GTIN Manager sets no **Status** filter by default. To narrow the list by status,
 
 ### Connect your GS1 account (GS1 Germany, Netherlands, Sweden and Brazil)
 
-If your prefix comes from one of these GS1 organizations, you can connect the app to your GS1 account so your products can sync to GS1. The plan page in the app lists "API Synchronization (where supported)" from **Growth** up, and "Auto Sync where your GS1 has an API" on **Automation**. On both, assigning a GTIN sends it to GS1.
+If your prefix comes from one of these GS1 organizations, you can connect the app to your GS1 account so your products can sync to GS1. This needs a plan that includes API Synchronization or Auto Sync; the plan page in the app shows which plans do. On those plans, assigning a GTIN usually sends the product to GS1.
 
 1. In the GS1 Assistant menu, click **Settings**.
 2. In the **Prefixes** table, click **Connect** in the **GS1 Connection** column of your prefix. The button shows only where the app can connect to that prefix's GS1 organization.
@@ -77,7 +77,7 @@ You do not need to connect to assign GTINs. For GS1 UK, US, Canada, France, Norw
 ### What to do next
 
 - **Assign GTINs to the rest of your catalog:** [Assign GTINs to Many Variants at Once](https://gs1assistant.crisp.help/en/article/bulk-gtin-assignment-assign-barcodes-to-your-entire-catalogue-at-once-1vrtodi/)
-- **Give new products a GTIN automatically** (Automation plan): [Assign GTINs to New Products Automatically with Shopify Flow](https://gs1assistant.crisp.help/en/article/using-shopify-flow-to-assign-gtins-to-new-products-1qol6ru/)
+- **Give new products a GTIN automatically** (plans that include Auto Assign): [Assign GTINs to New Products Automatically with Shopify Flow](https://gs1assistant.crisp.help/en/article/using-shopify-flow-to-assign-gtins-to-new-products-1qol6ru/)
 - **Fill in your GS1 Defaults** (brand, category, language and more) under **Settings** > **GS1 Defaults** before you download an import file.
 
 ### Troubleshooting

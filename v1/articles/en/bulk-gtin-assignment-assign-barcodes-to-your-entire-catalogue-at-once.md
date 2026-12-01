@@ -53,7 +53,7 @@ Bulk Assign never overwrites a barcode. To replace barcodes, for example values 
 
 ### Assign GTINs to new products automatically
 
-Bulk Assign covers the products you have today. To give new variants a GTIN as they are created, use Auto Assign. Auto Assign runs through Shopify Flow and needs the **Automation** plan. See [Assign GTINs to New Products Automatically with Shopify Flow](https://gs1assistant.crisp.help/en/article/using-shopify-flow-to-assign-gtins-to-new-products-1qol6ru/).
+Bulk Assign covers the products you have today. To give new variants a GTIN as they are created, use Auto Assign. Auto Assign runs through Shopify Flow, on plans that include Auto Assign. See [Assign GTINs to New Products Automatically with Shopify Flow](https://gs1assistant.crisp.help/en/article/using-shopify-flow-to-assign-gtins-to-new-products-1qol6ru/).
 
 ### Troubleshooting
 

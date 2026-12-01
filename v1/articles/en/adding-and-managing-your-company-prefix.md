@@ -5,7 +5,7 @@ Add your GS1 company prefix to GS1 Assistant, then choose its GTIN type and the 
 ### Before you start
 
 - **Your GS1 company prefix**, from your GS1 certificate or your GS1 account. Not sure you have one? See [Before You Install: Do You Have a GS1 Company Prefix?](https://gs1assistant.crisp.help/en/article/before-you-install-do-you-have-a-gs1-company-prefix-1rhru8v/)
-- **A plan that fits your prefix.** Essential supports prefixes up to 100 GTINs, Growth up to 1,000, and Automation any size.
+- **A plan that fits your prefix.** Plans differ in the prefix size they support. The plan page in the app and the App Store listing show the sizes.
 
 ### Add a prefix
 
@@ -65,7 +65,7 @@ GS1 Assistant assigns GTINs from a GS1 Company Prefix. A single GTIN cannot be a
 
 ### Connect your GS1 account
 
-For prefixes from GS1 Germany, Netherlands, Sweden and Brazil, a **Connect** button appears in the **GS1 Connection** column. Connecting needs the **Growth** plan or above. See [Set Up GS1 Assistant: Quick Start](https://gs1assistant.crisp.help/en/article/how-to-install-connect-and-add-your-prefix-17v6vte/) for the steps.
+For prefixes from GS1 Germany, Netherlands, Sweden and Brazil, a **Connect** button appears in the **GS1 Connection** column. Connecting needs a plan that includes API Synchronization or Auto Sync; the plan page in the app shows which plans do. See [Set Up GS1 Assistant: Quick Start](https://gs1assistant.crisp.help/en/article/how-to-install-connect-and-add-your-prefix-17v6vte/) for the steps.
 
 ### Troubleshooting
 

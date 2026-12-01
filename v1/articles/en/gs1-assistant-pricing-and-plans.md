@@ -76,7 +76,7 @@ There is no free trial. The Essential plan is $0 a month, so you can try GS1 Ass
 Choose a plan by the size of your GS1 company prefix, and by whether you want new products handled automatically.
 
 - **Your prefix holds more than 100 GTINs:** you need **Growth** at least. Over 1,000 GTINs, you need **Automation**. Check your prefix size under **Settings** > **Prefixes** (**Size**).
-- **Your prefix is from GS1 Germany, Netherlands, Sweden or Brazil:** as of November 2026, these GS1 organizations have an API that GS1 Assistant connects to. On **Growth** (API Synchronization) and **Automation** (Auto Sync), GS1 Assistant sends each GTIN to GS1 when you assign it.
+- **Your prefix is from GS1 Germany, Netherlands, Sweden or Brazil:** as of November 2026, these GS1 organizations have an API that GS1 Assistant connects to. On **Growth** (API Synchronization) and **Automation** (Auto Sync), GS1 Assistant usually sends each GTIN to GS1 when you assign it.
 - **You add new products often:** **Automation** gives each new variant a GTIN with Auto Assign, which runs through the **Assign GTIN to Variant** action in Shopify Flow. See [Using Shopify Flow to Assign GTINs to New Products](https://gs1assistant.crisp.help/en/article/using-shopify-flow-to-assign-gtins-to-new-products-1qol6ru/).
 - **You assign many GTINs each month on Growth:** a month with more than 42 GTINs costs more than Automation's $29.99 monthly price (42 GTINs on Growth cost exactly $29.99). On Essential, usage charges stop at $9.99 a month, however many GTINs you assign.
 
@@ -127,6 +127,7 @@ Include the charge amount and date from your Shopify bill, and the reason for yo
 
 These plans no longer appear on the listing:
 
+- **Until April 2026:** GS1 US at $9.99 a month or $99.99 a year.
 - **Until 28 September 2026:** Free (20 GTINs), Basic at $4.99 a month or $49.99 a year (500 GTINs), and Pro at $11.99 a month or $110 a year (unlimited GTINs).
 - **Briefly from 29 September 2026 (gone by 2 October 2026):** Pro at $49.99 a month or $499.99 a year.
 

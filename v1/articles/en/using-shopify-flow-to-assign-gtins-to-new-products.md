@@ -4,7 +4,7 @@ Set up Auto Assign so that every new variant gets a GTIN from your prefix when i
 
 ### Before you start
 
-- **The Automation plan.** Auto Assign and every GS1 Assistant action in Shopify Flow need the Automation plan. On other plans, assign GTINs yourself; see [Assign GTINs to Many Variants at Once](https://gs1assistant.crisp.help/en/article/bulk-gtin-assignment-assign-barcodes-to-your-entire-catalogue-at-once-1vrtodi/).
+- **A plan that includes Auto Assign.** The plan page in the app shows which plans do. Auto Assign and every GS1 Assistant action in Shopify Flow need such a plan. On other plans, assign GTINs yourself; see [Assign GTINs to Many Variants at Once](https://gs1assistant.crisp.help/en/article/bulk-gtin-assignment-assign-barcodes-to-your-entire-catalogue-at-once-1vrtodi/).
 - **Shopify Flow**, a free Shopify app, installed from the [Shopify App Store](https://apps.shopify.com/flow).
 - **A company prefix with free GTINs.** Check **Remaining** under **Settings** > **Prefixes**.
 
@@ -52,7 +52,7 @@ In Shopify Flow, **Run history** lists each run of the workflow.
 ### Troubleshooting
 
 - **A new variant has no GTIN.** Check that the workflow is on. Then check the **Needs GTIN** tab after **Start Scan**, and assign the variant yourself. If it keeps happening, add or lengthen the **Wait** step; bulk imports can need up to a minute.
-- **The workflow runs but nothing is assigned on any variant.** Check that your plan is Automation. Flow actions work only on that plan.
+- **The workflow runs but nothing is assigned on any variant.** Check that your plan includes Auto Assign. Flow actions work only on such plans.
 - **The workflow stopped assigning.** Your prefix may have no free GTINs left. Check **Remaining** under **Settings** > **Prefixes**.
 
 ### Related articles

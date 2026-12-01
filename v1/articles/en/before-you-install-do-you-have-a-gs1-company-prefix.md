@@ -22,7 +22,7 @@ The longer the prefix, the fewer GTINs it holds. For a 13-digit GTIN:
 | 8 digits | 10,000 |
 | 7 digits | 100,000 |
 
-Each variant needs its own GTIN. Count your variants, including sizes and colours, before you choose a size. Your GS1 Assistant plan also has a limit: Essential supports prefixes up to 100 GTINs, Growth up to 1,000, and Automation any size.
+Each variant needs its own GTIN. Count your variants, including sizes and colours, before you choose a size. Plans differ in the prefix size they support. The plan page in the app and the App Store listing show the sizes.
 
 ### Check whether you already have a prefix
 

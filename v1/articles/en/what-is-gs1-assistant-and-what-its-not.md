@@ -5,7 +5,7 @@ GS1 Assistant assigns GTINs from your own GS1 company prefix to your Shopify var
 ### What you need
 
 - **A GS1 company prefix** from your GS1 organization. GS1 Assistant assigns numbers from it; it does not create its own barcodes. Not sure you have one? See [Before You Install: Do You Have a GS1 Company Prefix?](https://gs1assistant.crisp.help/en/article/before-you-install-do-you-have-a-gs1-company-prefix-1rhru8v/)
-- **A plan that fits your prefix.** Essential supports prefixes up to 100 GTINs, Growth up to 1,000, and Automation any size.
+- **A plan that fits your prefix.** Plans differ in the prefix size they support. The plan page in the app and the App Store listing show the sizes.
 
 ### What GS1 Assistant does
 
@@ -13,12 +13,12 @@ GS1 Assistant assigns GTINs from your own GS1 company prefix to your Shopify var
 |---|---|
 | Assign GTINs | Pick variants in **GTIN Manager**, click **Assign GTIN**. The app takes the next free number from your prefix and writes it to the Shopify barcode field. |
 | Find barcodes that need attention | After **Start Scan**, the tabs show variants that need a GTIN, share a GTIN, or hold a value that is not a GTIN, with the reason. |
-| Give new products a GTIN automatically | Auto Assign through Shopify Flow. |
+| Give new products a GTIN automatically | Auto Assign through Shopify Flow, on plans that include Auto Assign. |
 | Send products to GS1 | Auto Sync for GS1 Germany, Netherlands, Sweden and Brazil. An import file for GS1 UK, US, Canada, France, Norway and Romania. List as of November 2026. |
 | Download barcode images | Click **Download Barcode** and choose **SVG Format** or **PNG Format**. |
 | Get a prefix in the US | **Settings** > arrow next to **Add** > **Get a New Prefix** licenses a prefix from GS1 US through the app. |
 
-Auto Assign needs the **Automation** plan. For sending products to GS1, the plan page lists "API Synchronization (where supported)" from **Growth** up, and "Auto Sync where your GS1 has an API" on **Automation**. On both, assigning a GTIN sends it to GS1.
+Auto Assign and sending products to GS1 depend on your plan; the plan page in the app shows what each plan includes. Auto Assign gives new variants a GTIN. To send products to GS1 you need a plan with API Synchronization or Auto Sync, and a GS1 organization with an API. On those plans, assigning a GTIN usually sends the product to GS1.
 
 ### What GS1 Assistant does not do
 

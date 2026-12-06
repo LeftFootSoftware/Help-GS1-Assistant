@@ -1,8 +1,8 @@
 ## GS1 Assistant pricing: plans, usage charges, cancelling and refunds
 
-GS1 Assistant (UPC EAN GTIN) is a Shopify app by Left Foot Software, not a GS1 organization. It has three plans: **Essential** at $0 a month, **Growth** at $4.99 a month, and **Automation** at $29.99 a month or $299.99 a year. Essential and Growth also have usage charges for the GTINs you assign each month. All charges appear on your Shopify bill, and GS1 Assistant takes no commission or share of your sales.
+GS1 Assistant (UPC EAN GTIN) is a Shopify app by Left Foot Software, not a GS1 organization. It has three plans: **Essential** at $0 a month, **Growth** at $4.99 a month, and **Automation** at $29.99 a month or $299.99 a year. Essential and Growth also have usage charges for the GTINs you assign each month, and the first 10 GTINs each month are free on both. Growth has a 7-day free trial. All charges appear on your Shopify bill, and GS1 Assistant takes no commission or share of your sales.
 
-Prices checked: 21 November 2026. The [GS1 Assistant listing in the Shopify App Store](https://apps.shopify.com/gs1-assistant) always shows the current prices.
+Prices checked: 6 December 2026. The [GS1 Assistant listing in the Shopify App Store](https://apps.shopify.com/gs1-assistant) always shows the current prices.
 
 ### What does each GS1 Assistant plan cost?
 
@@ -18,23 +18,23 @@ If your Shopify bill is in a local currency, Shopify converts app charges from U
 
 ### How do usage charges work?
 
-On **Essential** and **Growth**, you pay for the GTINs you assign each month, on top of the plan price. The first GTIN you assign each month is free on both plans. The two plans count the rest in different ways.
+On **Essential** and **Growth**, you pay for the GTINs you assign each month, on top of the plan price. The first 10 GTINs you assign each month are free on both plans. The two plans count the rest in different ways.
 
 **Essential: your monthly total sets one charge.** The number of GTINs you assign in the month decides the charge for all of them:
 
 | GTINs you assign in a month | Usage charge for the month |
 |---|---|
-| 1 | $0 |
-| 2 to 10 | $4.99 |
-| 11 or more | $9.99 |
+| 1 to 10 | $0 |
+| 11 to 20 | $4.99 |
+| 21 or more | $9.99 |
 
 **Growth: you pay a price for each GTIN, by tier.** Each tier's price applies only to the GTINs inside that tier:
 
 | GTINs you assign in a month | Price for each GTIN in this tier |
 |---|---|
-| 1st | $0 |
-| 2nd to 10th | $1.00 |
-| 11th to 100th | $0.50 |
+| 1st to 10th | $0 |
+| 11th to 20th | $1.00 |
+| 21st to 100th | $0.50 |
 | 101st to 1,000th | $0.05 |
 | 1,001st and more | $0.01 |
 
@@ -46,18 +46,23 @@ Shopify bills app usage charges on a 30-day billing cycle for each app.
 
 | Plan and GTINs you assign | Plan price | Usage charge | Total for the month |
 |---|---|---|---|
-| Essential, 1 GTIN | $0 | $0 | $0 |
-| Essential, 5 GTINs | $0 | $4.99 | $4.99 |
-| Essential, 20 GTINs | $0 | $9.99 | $9.99 |
-| Growth, 1 GTIN | $4.99 | $0 | $4.99 |
-| Growth, 10 GTINs | $4.99 | $9.00 (1 free + 9 × $1.00) | $13.99 |
-| Growth, 50 GTINs | $4.99 | $29.00 (1 free + 9 × $1.00 + 40 × $0.50) | $33.99 |
+| Essential, 5 GTINs | $0 | $0 | $0 |
+| Essential, 10 GTINs | $0 | $0 | $0 |
+| Essential, 20 GTINs | $0 | $4.99 | $4.99 |
+| Essential, 50 GTINs | $0 | $9.99 | $9.99 |
+| Essential, 100 GTINs | $0 | $9.99 | $9.99 |
+| Growth, 5 GTINs | $4.99 | $0 | $4.99 |
+| Growth, 10 GTINs | $4.99 | $0 | $4.99 |
+| Growth, 20 GTINs | $4.99 | $10.00 (10 free + 10 × $1.00) | $14.99 |
+| Growth, 50 GTINs | $4.99 | $25.00 (10 free + 10 × $1.00 + 30 × $0.50) | $29.99 |
+| Growth, 100 GTINs | $4.99 | $50.00 (10 free + 10 × $1.00 + 80 × $0.50) | $54.99 |
+| Automation, any number of GTINs | $29.99 | $0 | $29.99 |
 
-At 50 GTINs a month, Growth costs more than Automation's $29.99 monthly price.
+At 50 GTINs a month, Growth costs $29.99, the same as Automation's monthly price. Above 50 GTINs a month, Growth costs more than Automation.
 
 ### Is there a free plan, and what happens when I go past it?
 
-Yes. **Essential** costs $0 a month. You can keep assigning GTINs after your first free one; usage charges apply from the second GTIN in the month.
+Yes. **Essential** costs $0 a month, and the first 10 GTINs you assign each month are free. You can keep assigning GTINs after that; from the 11th GTIN in the month, usage charges apply, up to $9.99 for the month.
 
 The plan you need depends on the size of your GS1 company prefix:
 
@@ -69,7 +74,7 @@ The old limit of 20 GTINs belonged to the retired Free plan. It does not apply t
 
 ### Is there a free trial?
 
-There is no free trial. The Essential plan is $0 a month, so you can try GS1 Assistant on it.
+Yes. **Growth** has a 7-day free trial. The listing shows no trial for **Automation**. You can also try GS1 Assistant on **Essential**, which costs $0 a month and includes 10 free GTINs each month.
 
 ### Which plan fits you?
 
@@ -78,7 +83,7 @@ Choose a plan by the size of your GS1 company prefix, and by whether you want ne
 - **Your prefix holds more than 100 GTINs:** you need **Growth** at least. Over 1,000 GTINs, you need **Automation**. Check your prefix size under **Settings** > **Prefixes** (**Size**).
 - **Your prefix is from GS1 Germany, Netherlands, Sweden or Brazil:** as of November 2026, these GS1 organizations have an API that GS1 Assistant connects to. On **Growth** (API Synchronization) and **Automation** (Auto Sync), GS1 Assistant usually sends each GTIN to GS1 when you assign it.
 - **You add new products often:** **Automation** gives each new variant a GTIN with Auto Assign, which runs through the **Assign GTIN to Variant** action in Shopify Flow. See [Using Shopify Flow to Assign GTINs to New Products](https://gs1assistant.crisp.help/en/article/using-shopify-flow-to-assign-gtins-to-new-products-1qol6ru/).
-- **You assign many GTINs each month on Growth:** a month with more than 42 GTINs costs more than Automation's $29.99 monthly price (42 GTINs on Growth cost exactly $29.99). On Essential, usage charges stop at $9.99 a month, however many GTINs you assign.
+- **You assign more than about 50 GTINs a month on Growth:** Automation costs less. A month with 50 GTINs on Growth costs exactly $29.99, the same as Automation's monthly price, and 100 GTINs cost $54.99. On Essential, usage charges stop at $9.99 a month, however many GTINs you assign.
 
 ### Do I still pay GS1?
 
@@ -101,7 +106,7 @@ When you move to a more expensive plan, Shopify charges the difference for the d
 
 ### How do I cancel?
 
-To stop the monthly plan price, change to **Essential** with **Change Plan**. Essential costs $0 a month, but usage charges still apply when you assign GTINs.
+To stop the monthly plan price, change to **Essential** with **Change Plan**. Essential costs $0 a month, but usage charges still apply when you assign more than 10 GTINs in a month.
 
 To stop all GS1 Assistant charges, uninstall the app:
 
@@ -130,6 +135,7 @@ These plans no longer appear on the listing:
 - **Until April 2026:** GS1 US at $9.99 a month or $99.99 a year.
 - **Until 28 September 2026:** Free (20 GTINs), Basic at $4.99 a month or $49.99 a year (500 GTINs), and Pro at $11.99 a month or $110 a year (unlimited GTINs).
 - **Briefly from 29 September 2026 (gone by 2 October 2026):** Pro at $49.99 a month or $499.99 a year.
+- **Until December 2026:** usage charges on Essential and Growth started after the first GTIN each month, not the first 10. Essential charged $4.99 for 2 to 10 GTINs and $9.99 for 11 or more. Growth charged $1.00 for each GTIN from the 2nd to the 10th and $0.50 from the 11th to the 100th. Growth had no free trial.
 
 If your app still shows an older plan name, your price is the one on your Shopify bill. To move to a current plan, use **Change Plan**.
 

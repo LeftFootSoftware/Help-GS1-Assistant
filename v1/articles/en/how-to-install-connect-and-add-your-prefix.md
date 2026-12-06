@@ -10,6 +10,8 @@ Set up GS1 Assistant in three short tasks: scan your store, add your GS1 company
 
 The Dashboard's **Setup guide** lists the same tasks and ticks each one off as you finish it.
 
+**Prefer to set up with us?** Click **Help** > **Book a call** to book a 30-minute call for setup help or a walkthrough.
+
 ### 1. Scan your store
 
 1. Open **GS1 Assistant**. The **Dashboard** opens.

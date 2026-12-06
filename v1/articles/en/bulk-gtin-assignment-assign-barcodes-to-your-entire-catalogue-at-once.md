@@ -40,6 +40,8 @@ Shopify limits how fast apps can update products, so a large catalog takes time.
 
 If the prefix runs out of GTINs, assignment stops. The variants that did not get one stay under **Needs GTIN**.
 
+If Bulk Assign saved you time, a short review helps other merchants find the app. Click **Help** > **Rate us on the Shopify App Store**.
+
 ### Replace barcodes a variant already has
 
 Bulk Assign never overwrites a barcode. To replace barcodes, for example values listed under **Not a GTIN**, remove them first:

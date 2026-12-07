@@ -40,6 +40,8 @@ Shopify limits how fast apps can update products, so a large catalog takes time.
 
 If the prefix runs out of GTINs, assignment stops. The variants that did not get one stay under **Needs GTIN**.
 
+To print labels for these variants, you can use [Label Wizard](https://apps.shopify.com/label-wizard?utm_source=help-gs1-assistant&utm_medium=organic&utm_campaign=label-wizard), a separate app from the makers of GS1 Assistant. It prints the barcodes your products already have.
+
 If Bulk Assign saved you time, a short review helps other merchants find the app. Click **Help** > **Rate us on the Shopify App Store**.
 
 ### Replace barcodes a variant already has

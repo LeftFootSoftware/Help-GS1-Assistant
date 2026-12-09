@@ -7,7 +7,7 @@ Connect GS1 Assistant to your GS1 account, so the products you assign GTINs to a
 | Your GS1 organization | How products reach GS1 |
 |---|---|
 | GS1 Germany, Netherlands, Sweden, Brazil | Auto Sync, after you connect your GS1 account |
-| GS1 UK, US, Canada, France, Norway, Romania | An import file; see [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-1y4cusk/) |
+| GS1 UK, US, Canada, France, Norway, Romania | An import file; see [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-qexkth/) |
 | Any other organization | You add products in your GS1 portal yourself |
 
 This list is correct as of November 2026.
@@ -15,7 +15,7 @@ This list is correct as of November 2026.
 ### Before you start
 
 - **The right plan.** You need a plan that includes API Synchronization or Auto Sync; the plan page in the app shows which plans do. On those plans, assigning a GTIN usually sends the product to GS1.
-- **Your prefix is added** under **Settings** > **Prefixes**. See [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-6cxy7p/).
+- **Your prefix is added** under **Settings** > **Prefixes**. See [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-czj2vs/).
 - **Admin access to your GS1 account.** The access token must come from a GS1 user with admin rights for the prefix you connect. For GS1 Germany, a token from a user without those rights does not work.
 
 ### Connect your GS1 account
@@ -50,5 +50,5 @@ Your GS1 organization checks what it receives and decides what it accepts.
 ### Related articles
 
 - [Set Up GS1 Assistant: Quick Start](https://gs1assistant.crisp.help/en/article/how-to-install-connect-and-add-your-prefix-17v6vte/)
-- [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-1y4cusk/)
-- [What the GTIN Status Counts and Tabs Mean](https://gs1assistant.crisp.help/en/article/understanding-gtin-status-what-ok-invalid-unassigned-and-verified-mean-cieak9/)
+- [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-qexkth/)
+- [What the GTIN Status Counts and Tabs Mean](https://gs1assistant.crisp.help/en/article/understanding-gtin-status-what-ok-invalid-unassigned-and-verified-mean-15n8fuw/)

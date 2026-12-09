@@ -18,9 +18,9 @@ The counts update only when you scan. Click **Start Scan** after you assign GTIN
 
 | Group | What it means | What to do |
 |---|---|---|
-| **Valid GTINs** | The barcode has the format of a GTIN, and the **Member Organization** column shows which GS1 organization its prefix comes from. | Nothing in GS1 Assistant. To add the products to GS1's records, see [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-1y4cusk/). |
-| **Needs GTIN** | The variant has no barcode. | Assign one: see [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1kpwezj/) or [Assign GTINs to Many Variants at Once](https://gs1assistant.crisp.help/en/article/bulk-gtin-assignment-assign-barcodes-to-your-entire-catalogue-at-once-1vrtodi/). |
-| **Duplicate GTINs** | More than one variant has the same barcode. The tab groups them in one row, for example "2 variants". | Keep the GTIN on one variant and give the others a new one. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/). |
+| **Valid GTINs** | The barcode has the format of a GTIN, and the **Member Organization** column shows which GS1 organization its prefix comes from. | Nothing in GS1 Assistant. To add the products to GS1's records, see [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-qexkth/). |
+| **Needs GTIN** | The variant has no barcode. | Assign one: see [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1j181t5/) or [Assign GTINs to Many Variants at Once](https://gs1assistant.crisp.help/en/article/bulk-gtin-assignment-assign-barcodes-to-your-entire-catalogue-at-once-1vrtodi/). |
+| **Duplicate GTINs** | More than one variant has the same barcode. The tab groups them in one row, for example "2 variants". | Keep the GTIN on one variant and give the others a new one. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/). |
 | **Not a GTIN** | The barcode field has a value that is not a valid GTIN. A label gives the reason, for example **Invalid Check Digit** or **Not GTIN**. | See **Fix a Not a GTIN value** below. |
 
 > **Note:** Valid GTINs is a format check. It does not mean that GS1 has the product on record, or that a marketplace accepts the code. The **Verified by GS1** column shows whether a product was submitted to GS1.
@@ -64,6 +64,6 @@ Most **Not a GTIN** values were in the barcode field before GS1 Assistant was in
 
 ### Related articles
 
-- [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1kpwezj/)
-- [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/)
-- [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-1y4cusk/)
+- [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1j181t5/)
+- [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/)
+- [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-qexkth/)

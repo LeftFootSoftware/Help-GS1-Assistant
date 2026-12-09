@@ -25,7 +25,7 @@ GS1 Assistant writes each GTIN in the format set by your prefix's **GTIN Type** 
 - **EAN** writes 13 digits.
 - **GTIN** writes 14 digits, starting with 0.
 
-A GS1 US or GS1 Canada prefix is added with a leading 0. Keep **UPC** to write 12-digit UPCs; **EAN** and **GTIN** write the same numbers with one or two zeros in front. To change the type, see [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-6cxy7p/).
+A GS1 US or GS1 Canada prefix is added with a leading 0. Keep **UPC** to write 12-digit UPCs; **EAN** and **GTIN** write the same numbers with one or two zeros in front. To change the type, see [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-czj2vs/).
 
 GS1 Assistant reads UPC, EAN and GTIN-14 values that start with 0. It does not support EAN-8, or GTIN-14 values that start with 1 to 9. An 8-digit barcode shows under **Not a GTIN**.
 
@@ -49,8 +49,8 @@ Not always. If you sell only through your own Shopify store, you can use your ow
 
 - **Buying resold barcodes.** Cheap reseller barcodes are registered to another company, or to none, in GS1's records. Buy your prefix from a GS1 organization. See [Where Should I Buy GTINs From?](https://gs1assistant.crisp.help/en/article/where-should-i-buy-gtins-from-17okkfp/)
 - **One GTIN on several variants.** Each size, colour or configuration needs its own GTIN. GS1 Assistant lists shared GTINs under **Duplicate GTINs**.
-- **Reusing a GTIN for a different product.** A GTIN identifies one product for good. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/).
+- **Reusing a GTIN for a different product.** A GTIN identifies one product for good. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/).
 
 ### Next step
 
-[Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-6cxy7p/)
+[Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-czj2vs/)

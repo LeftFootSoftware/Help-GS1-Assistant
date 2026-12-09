@@ -1,6 +1,8 @@
 ## GS1 Rejected My Import File
 
-Fix the most common reasons a GS1 portal rejects the import file you downloaded from GS1 Assistant. GS1 Assistant fills the file from your Shopify data and the fields you chose; your GS1 organization checks it against its own rules.
+Fix the most common reasons a GS1 portal rejects the import file you downloaded from GS1 Assistant.
+
+GS1 Assistant fills the file from your Shopify data and the fields you chose; your GS1 organization checks it against its own rules.
 
 ### Before you upload again
 

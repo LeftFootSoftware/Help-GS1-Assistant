@@ -1,6 +1,8 @@
 ## License a GS1 US Company Prefix in GS1 Assistant
 
-If you sell in the US and have no GS1 company prefix yet, license one from GS1 US inside GS1 Assistant. Left Foot Software, the maker of GS1 Assistant, is a GS1 US Channel Partner, so you can choose a package without leaving the app.
+No GS1 company prefix yet and selling in the US? License one from GS1 US inside GS1 Assistant.
+
+Left Foot Software, the maker of GS1 Assistant, is a GS1 US Channel Partner, so you can choose a package without leaving the app.
 
 ### Before you start
 

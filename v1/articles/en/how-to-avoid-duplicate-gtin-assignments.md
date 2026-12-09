@@ -60,7 +60,7 @@ The **Duplicate GTINs** tab in **GTIN Manager** lists every GTIN that more than 
 
 ![screenshot:The Unassign 1 GTINs? window with the Unassign 1 GTINs button outlined.](DuplicatesUnassignConfirm.png)
 
-5. Click the **Needs GTIN** tab and assign new GTINs to those variants. See [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1kpwezj/).
+5. Click the **Needs GTIN** tab and assign new GTINs to those variants. See [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1j181t5/).
 6. Click **Start Scan**. The GTIN leaves the **Duplicate GTINs** tab.
 
 > **Warning:** Only remove a GTIN that was never published: not listed on a marketplace, not sent to GS1 and not printed on packaging. A published GTIN stays linked to its product.
@@ -77,6 +77,6 @@ If you used the app on another store, or before you reinstalled it, check the **
 
 ### Related articles
 
-- [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-6cxy7p/)
-- [What the GTIN Status Counts and Tabs Mean](https://gs1assistant.crisp.help/en/article/understanding-gtin-status-what-ok-invalid-unassigned-and-verified-mean-cieak9/)
+- [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-czj2vs/)
+- [What the GTIN Status Counts and Tabs Mean](https://gs1assistant.crisp.help/en/article/understanding-gtin-status-what-ok-invalid-unassigned-and-verified-mean-15n8fuw/)
 - [Assign GTINs to Many Variants at Once](https://gs1assistant.crisp.help/en/article/bulk-gtin-assignment-assign-barcodes-to-your-entire-catalogue-at-once-1vrtodi/)

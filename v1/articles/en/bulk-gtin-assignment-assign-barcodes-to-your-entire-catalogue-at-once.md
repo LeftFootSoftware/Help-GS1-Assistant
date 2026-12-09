@@ -4,9 +4,9 @@ Bulk Assign gives every variant you select the next free GTIN from your company 
 
 ### Before you start
 
-- **A company prefix in the app.** It appears under **Settings** > **Prefixes**. To add one, see [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-6cxy7p/).
+- **A company prefix in the app.** It appears under **Settings** > **Prefixes**. To add one, see [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-czj2vs/).
 - **Enough free GTINs.** The **Remaining** column shows how many GTINs the prefix has left. Each variant uses one.
-- **The right starting point.** If you used GTINs from this prefix before (by hand, in a spreadsheet, in another store or in another system), set the **Start** of the prefix's range past those numbers first. Otherwise the app can assign a GTIN that is already in use. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/).
+- **The right starting point.** If you used GTINs from this prefix before (by hand, in a spreadsheet, in another store or in another system), set the **Start** of the prefix's range past those numbers first. Otherwise the app can assign a GTIN that is already in use. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/).
 
 ![screenshot:Settings, Prefixes table. The Remaining column for prefix 5065023978 is outlined and shows 39.](BulkPrefixRemaining.png)
 
@@ -65,11 +65,11 @@ Bulk Assign covers the products you have today. To give new variants a GTIN as t
 - **Some variants were skipped.** They already had a barcode value. Look for them under **Not a GTIN** or **Valid GTINs**. To replace the values, see **Replace barcodes a variant already has** above.
 - **The counts did not change.** Click **Start Scan**. The counts do not update by themselves after a run or after a Shopify Flow assignment.
 - **Assignment stopped before the end.** The prefix has no free GTINs left. Check **Remaining** under **Settings** > **Prefixes**, then add another prefix.
-- **A new GTIN is already used somewhere else.** The prefix's range started too low. Follow [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/).
+- **A new GTIN is already used somewhere else.** The prefix's range started too low. Follow [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/).
 
 ### Related articles
 
-- [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1kpwezj/)
-- [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/)
-- [What the GTIN Status Counts and Tabs Mean](https://gs1assistant.crisp.help/en/article/understanding-gtin-status-what-ok-invalid-unassigned-and-verified-mean-cieak9/)
+- [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1j181t5/)
+- [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/)
+- [What the GTIN Status Counts and Tabs Mean](https://gs1assistant.crisp.help/en/article/understanding-gtin-status-what-ok-invalid-unassigned-and-verified-mean-15n8fuw/)
 - [Assign GTINs to New Products Automatically with Shopify Flow](https://gs1assistant.crisp.help/en/article/using-shopify-flow-to-assign-gtins-to-new-products-1qol6ru/)

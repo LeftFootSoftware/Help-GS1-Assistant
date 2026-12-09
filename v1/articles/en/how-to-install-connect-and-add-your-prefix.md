@@ -38,7 +38,7 @@ When the scan finishes, the counters show how many variants have a valid GTIN (*
 
 The prefix appears in the **Prefixes** table with its **Size** and **Remaining** GTINs.
 
-**Used GTINs from this prefix before?** Before you assign anything, set where the app should start, so it does not hand out a number that is already in use. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/).
+**Used GTINs from this prefix before?** Before you assign anything, set where the app should start, so it does not hand out a number that is already in use. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/).
 
 **No prefix yet, in the US?** Click the arrow next to **Add**, then **Get a New Prefix**, to license a prefix from GS1 US through the app.
 
@@ -74,7 +74,7 @@ If your prefix comes from one of these GS1 organizations, you can connect the ap
 
 ![screenshot:The GS1 Connection window for GS1 Germany. The Generate Access Token on GS1 Germany link (3) and the Access Token field (4) are outlined.](QuickStartConnect.png)
 
-You do not need to connect to assign GTINs. For GS1 UK, US, Canada, France, Norway and Romania, download an import file for your GS1 portal instead; see [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-1y4cusk/).
+You do not need to connect to assign GTINs. For GS1 UK, US, Canada, France, Norway and Romania, download an import file for your GS1 portal instead; see [Download an Import File for Your GS1 Portal](https://gs1assistant.crisp.help/en/article/downloading-your-gtin-export-file-for-retailers-and-marketplaces-qexkth/).
 
 ### What to do next
 
@@ -91,6 +91,6 @@ You do not need to connect to assign GTINs. For GS1 UK, US, Canada, France, Norw
 
 ### Related articles
 
-- [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-6cxy7p/)
-- [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1kpwezj/)
-- [What the GTIN Status Counts and Tabs Mean](https://gs1assistant.crisp.help/en/article/understanding-gtin-status-what-ok-invalid-unassigned-and-verified-mean-cieak9/)
+- [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-czj2vs/)
+- [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1j181t5/)
+- [What the GTIN Status Counts and Tabs Mean](https://gs1assistant.crisp.help/en/article/understanding-gtin-status-what-ok-invalid-unassigned-and-verified-mean-15n8fuw/)

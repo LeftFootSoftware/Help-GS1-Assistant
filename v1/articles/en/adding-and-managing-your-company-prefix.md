@@ -38,7 +38,7 @@ The **GTIN Type** sets the format GS1 Assistant writes to the Shopify barcode fi
 
 ![screenshot:The Company Prefixes page with Prefix Details. The GTIN Type list (3) set to EAN and the Save button (4) in the Unsaved changes bar are outlined.](PrefixGTINType.png)
 
-The new type applies to GTINs assigned from now on. Barcodes already assigned keep their old format. To change them, unassign them and assign them again; see [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1kpwezj/).
+The new type applies to GTINs assigned from now on. Barcodes already assigned keep their old format. To change them, unassign them and assign them again; see [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1j181t5/).
 
 ### Change the range the app assigns from
 
@@ -51,7 +51,7 @@ The new type applies to GTINs assigned from now on. Barcodes already assigned ke
 
 ![screenshot:The Ranges section with Start 51 and End 89 (3) outlined, and Minimum 0 and Maximum 99 below them.](PrefixRanges.png)
 
-Used GTINs from this prefix outside GS1 Assistant? Set **Start** above the highest number you already used, and list any GTINs to skip under **Exclude**. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/).
+Used GTINs from this prefix outside GS1 Assistant? Set **Start** above the highest number you already used, and list any GTINs to skip under **Exclude**. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/).
 
 ### Get a new prefix from GS1 US
 
@@ -77,5 +77,5 @@ For prefixes from GS1 Germany, Netherlands, Sweden and Brazil, a **Connect** but
 ### Related articles
 
 - [Set Up GS1 Assistant: Quick Start](https://gs1assistant.crisp.help/en/article/how-to-install-connect-and-add-your-prefix-17v6vte/)
-- [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/)
-- [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1kpwezj/)
+- [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/)
+- [Assign a GTIN to One Variant](https://gs1assistant.crisp.help/en/article/assign-your-first-gtin-to-a-product-1j181t5/)

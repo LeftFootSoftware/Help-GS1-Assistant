@@ -117,7 +117,7 @@ To stop all GS1 Assistant charges, uninstall the app:
 
 Uninstalling stops future billing cycles. A charge that Shopify has already generated for your next bill can still appear on it. If you want to ask for a refund, contact us before you uninstall.
 
-Before you uninstall, download any export files you need. Shopify notes that some app data cannot be restored after you uninstall. If you install GS1 Assistant again later, review your earlier assignments before you assign new GTINs. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-6wuc5a/).
+Before you uninstall, download any export files you need. Shopify notes that some app data cannot be restored after you uninstall. If you install GS1 Assistant again later, review your earlier assignments before you assign new GTINs. See [How to Avoid Duplicate GTIN Assignments](https://gs1assistant.crisp.help/en/article/how-to-avoid-duplicate-gtin-assignments-1nlj4lw/).
 
 ### Can I get a refund?
 

@@ -5,7 +5,7 @@ If you sell in the US and have no GS1 company prefix yet, license one from GS1 U
 ### Before you start
 
 - **This is for GS1 US only.** For another country, contact the GS1 organization of the country where your business is registered. In the window, **Find My GS1 Member Organization** helps you find it.
-- **Already have a prefix?** You do not need a new one. Add it under **Settings** > **Prefixes**. See [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-6cxy7p/).
+- **Already have a prefix?** You do not need a new one. Add it under **Settings** > **Prefixes**. See [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-czj2vs/).
 - **Decide how many GTINs you need.** You need one GTIN for each variant, for example each size and color of a shirt. Leave room for products you plan to add.
 
 ### License a prefix
@@ -40,4 +40,4 @@ Then assign GTINs to your variants. See [Assign GTINs to Many Variants at Once](
 
 - [Before You Install: Do You Have a GS1 Company Prefix?](https://gs1assistant.crisp.help/en/article/before-you-install-do-you-have-a-gs1-company-prefix-1rhru8v/)
 - [Where Should I Buy GTINs From?](https://gs1assistant.crisp.help/en/article/where-should-i-buy-gtins-from-17okkfp/)
-- [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-6cxy7p/)
+- [Add and Manage Your Company Prefix](https://gs1assistant.crisp.help/en/article/adding-and-managing-your-company-prefix-czj2vs/)

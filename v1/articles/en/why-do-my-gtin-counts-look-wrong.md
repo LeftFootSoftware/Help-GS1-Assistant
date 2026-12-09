@@ -1,6 +1,8 @@
 ## Why Do My GTIN Counts Look Wrong?
 
-Find out why a count in GS1 Assistant differs from what you expect, and how to correct it. Most differences come from how each count is calculated, not from lost GTINs.
+Find out why a count in GS1 Assistant differs from what you expect, and how to correct it.
+
+Most differences come from how each count is calculated, not from lost GTINs.
 
 ### The counts GS1 Assistant shows
 

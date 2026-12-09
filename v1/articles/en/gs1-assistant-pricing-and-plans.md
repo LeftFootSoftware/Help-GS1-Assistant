@@ -1,5 +1,7 @@
 ## GS1 Assistant pricing: plans, usage charges, cancelling and refunds
 
+GS1 Assistant has three plans: **Essential** at $0 a month, **Growth** at $4.99 a month, and **Automation** at $29.99 a month or $299.99 a year.
+
 GS1 Assistant (UPC EAN GTIN) is a Shopify app by Left Foot Software, not a GS1 organization. It has three plans: **Essential** at $0 a month, **Growth** at $4.99 a month, and **Automation** at $29.99 a month or $299.99 a year. Essential and Growth also have usage charges for the GTINs you assign each month, and the first 10 GTINs each month are free on both. Growth has a 7-day free trial. All charges appear on your Shopify bill, and GS1 Assistant takes no commission or share of your sales.
 
 Prices checked: 6 December 2026. The [GS1 Assistant listing in the Shopify App Store](https://apps.shopify.com/gs1-assistant) always shows the current prices.

@@ -1,6 +1,8 @@
 ## What the GTIN Status Counts and Tabs Mean
 
-After each scan, GS1 Assistant sorts your variants into four groups: **Valid GTINs**, **Needs GTIN**, **Duplicate GTINs** and **Not a GTIN**. This article explains each group, the labels and colours in the list, and what to do next.
+After each scan, GS1 Assistant sorts your variants into four groups: **Valid GTINs**, **Needs GTIN**, **Duplicate GTINs** and **Not a GTIN**.
+
+This article explains each group, the labels and colours in the list, and what to do next.
 
 ### Where you see the groups
 

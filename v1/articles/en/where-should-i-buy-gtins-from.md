@@ -1,6 +1,8 @@
 ## Where Should I Buy GTINs From?
 
-Buy your GTINs from an official GS1 organization, usually the one in the country where your business is based or where you sell most. This article covers what differs between GS1 organizations, so you can choose.
+Buy your GTINs from an official GS1 organization, usually the one in the country where your business is based or where you sell most.
+
+This article covers what differs between GS1 organizations, so you can choose.
 
 ### How GS1 is organized
 

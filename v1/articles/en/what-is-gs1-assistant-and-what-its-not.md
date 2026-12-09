@@ -1,6 +1,6 @@
 ## What GS1 Assistant Does (and What It Doesn't)
 
-GS1 Assistant assigns GTINs from your own GS1 company prefix to your Shopify variants, shows which barcodes need attention, and helps you send your products to GS1.
+GS1 Assistant assigns GTINs from your GS1 company prefix to your Shopify variants, shows which barcodes need attention, and helps you send products to GS1.
 
 ### What you need
 
